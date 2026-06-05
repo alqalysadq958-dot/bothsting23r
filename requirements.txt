@@ -1,0 +1,11 @@
+pyrogram>=2.0.0
+tgcrypto
+Flask
+redis
+requests
+pytz
+yt-dlp
+aiohttp
+mutagen
+Pillow
+kvsqlite
